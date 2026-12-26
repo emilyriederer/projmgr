@@ -47,11 +47,12 @@ Getting a PAT from GitHub is easy!
 2. Click on your username and/or profile picture
 3. Choose **Settings**
 4. Choose **Developer Settings**
-5. In the left sidebar, choose **Personal access tokens**
-6. Choose **Generate new token**
-7. Provide a name and description for your token. This doesn't really matter very much.
-8. Choose **Generate token**
-9. Copy the token you are given to your clipboard.
+5. In the left sidebar, choose **Personal access tokens** (and **Tokens (classic)** if shown)
+6. Choose **Generate new token** (and **Generate new token (classic)** if shown)
+7. Provide a name and description for your token. This doesn't really matter very much. Choose an expiration option if shown.
+8. Select the scopes (permissions) for your token. Check the **repo** box to grant repository read and write access for issues, milestones, and collaborator checks, and also check **read:org** if you run `check_credentials()` on organization-owned repositories. Without the **repo** scope selected, `check_credentials()` reports `FALSE` for repository permissions and `post_*()` requests fail with a `404 Not Found` error. (Checking only **public_repo** covers public-repository issue and milestone operations, while `check_credentials()` still requires **repo**.)
+9. Choose **Generate token**
+10. Copy the token you are given to your clipboard.
 
 ## Setting your PAT
 
